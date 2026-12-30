@@ -1,0 +1,2 @@
+# RODECaster Duo USB control interface only. Grant access to the active seat.
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="19f7", ATTRS{idProduct}=="0095", TAG+="uaccess"
